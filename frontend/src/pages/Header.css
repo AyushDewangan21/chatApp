@@ -1,0 +1,30 @@
+#headerDiv {
+  height: 10vh;
+  width: 100%;
+  background-color: rgba(0, 5, 53, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  color: white;
+}
+
+#logo {
+  /* height: 10vh; */
+  margin-left: 5vw;
+  font-weight: 800;
+}
+
+#heroLink {
+  margin-left: 25vw;
+}
+
+#heroLink > a {
+  color: white;
+  margin: 20px;
+  text-decoration: none;
+}
+
+#heroLink a:focus-visible {
+  outline: 2px solid #f8f8f8;
+  outline-offset: 2px;
+}

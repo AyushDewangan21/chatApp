@@ -1,0 +1,55 @@
+#home1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+}
+
+#home2 {
+  height: 50vh;
+  width: 50vw;
+  border-radius: 40px;
+  margin-top: 10vh;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 5, 53, 0.92),
+    rgba(35, 39, 86, 0.92)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#contH1 {
+  display: flex;
+  align-items: center;
+  gap: 5vw;
+}
+#messageIcon {
+  height: 40vh;
+  width: 20vw;
+  background-image: url("https://cdn-icons-png.flaticon.com/512/685/685887.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#reliableIcon {
+  height: 40vh;
+  width: 20vw;
+  background-image: url("https://cdn-icons-png.flaticon.com/512/1600/1600232.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#worldIcon {
+  height: 40vh;
+  width: 20vw;
+  background-image: url("https://static.thenounproject.com/png/2578404-200.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
